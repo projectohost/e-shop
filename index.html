@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rully - Магазин одягу</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./catalog.css" />
+</head>
+
+<body>
+  <!-- Шапка -->
+  <header>
+    <h1><a href="/"> Rully </a></h1>
+    <nav>
+      <ul>
+        <!-- <li><a href="./mens.html">Чоловічий одяг</a></li>
+          <li><a href="./womens.html">Жіночий одяг</a></li>
+          <li><a href="./accessories.html">Аксесуари</a></li>-->
+        <li><a href="./catalog.html">Каталог</a></li>
+        <li><a href="./index.html#about">Про нас</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Банер -->
+  <section class="banner">Стиль для кожного від Rully</section>
+
+  <!-- Товари -->
+  <!-- <section class="products">
+    <div class="product-card">
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="Куртка" />
+      <h3>Куртка</h3>
+      <p>1500 грн</p>
+      <button>Купити</button>
+    </div>
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNXCBKJny3xAWYc1PGj7boAhkKUOgATdn6TQ&s"
+        alt="Сукня" />
+      <h3>Сукня</h3>
+      <p>1200 грн</p>
+      <button>Купити</button>
+    </div>
+    <div class="product-card">
+      <img
+        src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUSERMTEhUVFxUVFxcVGBsaGBgZGRgWFx0YFxgYICgjGBonHRUXIT0iJSktLjAuGB8zODMtNygtLysBCgoKDg0NFRAQFSsZFR0tLS0tLS0rLSstLS03Ky0tLSsrKysrKy0tLS0uKzgrLSstKzcrKzc3LS0tLS0tNy03K//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAgIDAQAAAAAAAAAAAAAABgcEBQIDCAH/xABJEAABAwIDBAcEBQcKBwEAAAABAAIDBBESITEFBkFRBxMiYXGRoTJSgbEjQmJy0RSSorLB0vAWM0NTY4KTs8LhFRc0RHODlCT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQEh/9oADAMBAAIRAxEAPwC8UREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERARa/bm2oKSIzVDwxo095x91o4lUztfpdq3zh1OGwxNOTCA4vH2yefJtrczqgvZFHt0d7qevjBjcGyAXfE49pvMj3m/aHMXsclIUBERAREQEREBERAREQEREBERAREQFqaveOnjfge+2di4AloOli7S6ytsQPfBMyJ2CR0cjWO91xaQ091iQo9uBWE04o6iMxzwNwPjePaZchrxwc22VxlcciEErY8EAggg5gjQhR7b2+1HS5SSgu91pB9b2VddJe9vUSmhoHOjDf521sAcbHCwfVtfMDK50uCqxqHG+J5JceLjmfPRFejtgb9UtUQ1hLcRs0mxaT7twcj3FSheXt1aoh8jLkEgPaM73abG3fn6L0ZuxtT8ppo5frWwu+8Mj+PxQ3G1RERBRfpC3sbs+m6wWdK8lsTTxNs3HuH7QpQqv6TqejdUMn2hPiihj+jpYz25XFxLi48GHsjK17ZkcQryh2dtLbDzM55EQJDp5iREyxzEY+sRyaLcCQt1sPdjZDqllJ1s9ZK7EXSB3VQtwtJNsJu7TQF34R3eXfGWr7AAhgb2Y4Y8mhg94Cwdw4AC2ijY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"
+        alt="Кросівки" />
+      <h3>Кросівки</h3>
+      <p>2000 грн</p>
+      <button>Купити</button>
+    </div>
+  </section> -->
+
+<!-- collections.html (вставити всередину <body> вашої сторінки там, де потрібно показати колекції) -->
+  <section id="collections" class="collections-section">
+    <div class="collections-top">
+      <div class="collections-title">
+        <h2>Колекції</h2>
+        <p class="subtitle">Нова підбірка сезонних образів — знайди свій стиль</p>
+      </div>
+      <div class="collections-controls">
+        <a href="./catalog.html" class="btn-outline">Переглянути весь каталог</a>
+      </div>
+    </div>
+  
+    <div class="collections-grid">
+      <!-- Картка колекції 1 -->
+      <article class="collection-card" tabindex="0" aria-labelledby="col-1-title">
+        <div class="card-media" style="background-image: url('https://images.unsplash.com/photo-1666477338260-4a4885183b68?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGF1dHVtbiUyMGNsb3RoaW5nfGVufDB8MHwwfHx8Mg%3D%3D&auto=format&fit=crop&q=60&w=600');">
+          <span class="badge">Нова</span>
+        </div>
+        <div class="card-body">
+          <h3 id="col-1-title">Осіння колекція</h3>
+          <p>Теплі тони, куртки та светри для прогулок містом.</p>
+          <a href="./catalog.html?collection=autumn" class="btn-primary" aria-label="Переглянути осінню колекцію">Переглянути</a>
+        </div>
+      </article>
+  
+      <!-- Картка колекції 2 -->
+      <article class="collection-card" tabindex="0" aria-labelledby="col-2-title">
+        <div class="card-media" style="background-image: url('https://images.unsplash.com/photo-1588718862567-37662529f6d5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1046');">
+          <span class="badge">Популярна</span>
+        </div>
+        <div class="card-body">
+          <h3 id="col-2-title">Повсякденна</h3>
+          <p>Кежуал-стиль: футболки, джинси й базові речі на кожен день.</p>
+          <a href="./catalog.html?collection=casual" class="btn-primary">Переглянути</a>
+        </div>
+      </article>
+  
+      <!-- Картка колекції 3 -->
+      <article class="collection-card" tabindex="0" aria-labelledby="col-3-title">
+        <div class="card-media" style="background-image: url('https://static.showit.co/800/0fyZY3l7YvHM2Pj5u7EQjg/137798/ellis_christmas_2023_by_cassey_golden_photography-websize-25.jpg');">
+          <span class="badge">Сім'я</span>
+        </div>
+        <div class="card-body">
+          <h3 id="col-3-title">Святкова</h3>
+          <p>Святкові сукні й сорочки для особливих моментів.</p>
+          <a href="./catalog.html?collection=party" class="btn-primary">Переглянути</a>
+        </div>
+      </article>
+  
+      <!-- Картка колекції 4 -->
+      <article class="collection-card" tabindex="0" aria-labelledby="col-4-title">
+        <div class="card-media" style="background-image: url('https://images.unsplash.com/photo-1732708866430-c24dd208a0b4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171');">
+          <span class="badge">Весна</span>
+        </div>
+        <div class="card-body">
+          <h3 id="col-4-title">Весняна колекція</h3>
+          <p>Речі які завжди підійдуть для весняної прогулянки.</p>
+          <a href="./catalog.html?collection=eco" class="btn-primary">Переглянути</a>
+        </div>
+      </article>
+    </div>
+  
+    <div class="collections-footer">
+      <a href="./catalog.html" class="link-more">Показати більше колекцій →</a>
+    </div>
+  </section>
+  
+
+  <footer class="footer" id="about">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>StyleStore</h3>
+        <p>Магазин сучасного одягу, створений для тих, хто хоче виглядати стильно кожного дня.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Швидкі посилання</h4>
+        <ul>
+          <li><a href="#">Головна</a></li>
+          <li><a href="#">Каталог</a></li>
+          <li><a href="#">Про нас</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Контакти</h4>
+        <p>📍 Київ, вул. Модна, 21</p>
+        <p>📞 +380 97 123 45 67</p>
+        <p>✉️ info@stylestore.ua</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Ми в соцмережах</h4>
+        <div class="social-icons">
+          <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Facebook_f_logo_%282019%29.svg/2048px-Facebook_f_logo_%282019%29.svg.png" alt="Facebook"></a>
+          <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+          <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tiktok_icon.svg/1200px-Tiktok_icon.svg.png" alt="TikTok"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 StyleStore. Усі права захищені.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

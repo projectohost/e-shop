@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalog with Filters</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./catalog.css" />
+  </head>
+  <body>
+    <header>
+      <h1><a href="/"> Rully </a></h1>
+      <nav>
+        <ul>
+          <!-- <li><a href="./mens.html">Чоловічий одяг</a></li>
+          <li><a href="./womens.html">Жіночий одяг</a></li>
+          <li><a href="./accessories.html">Аксесуари</a></li>-->
+          <li><a href="./catalog.html">Каталог</a></li> 
+          <li><a href="./index.html#about">Про нас</a></li>
+          <button class="showcart" onclick=showCart()><img width="50" src="https://gallery.yopriceville.com/var/albums/Free-Clipart-Pictures/Sale-Stickers-PNG/Shopping_Cart_Icon_PNG_Clipart.png?m=1629814077" alt="cart"></button>
+        </ul>
+      </nav>
+    </header>
+    <!-- <h1>Каталог одягу</h1> -->
+
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="all">Усі категорії</option>
+        <option value="men">Чоловічий одяг</option>
+        <option value="women">Жіночий одяг</option>
+      </select>
+
+      <input
+        type="number"
+        id="maxPriceFilter"
+        placeholder="Макс. ціна (наприклад 1000)"
+        min="0"
+      />
+    </div>
+
+    <div class="catalog" id="catalog"></div>
+
+    <div class="cart">
+      <h2>Ваш кошик</h2>
+      <div id="cartItems"></div>
+      <p class="total">Разом: <span id="totalSum">0</span> грн</p>
+      <button class="order-btn" id="orderBtn">Замовити</button>
+    </div>
+    
+    <script src="./catalog.js"></script>
+  </body>
+</html>
